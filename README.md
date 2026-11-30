@@ -6,6 +6,8 @@ Inspect layout and CSS problems on the page you are looking at, then download an
 
 [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/beeladybug/hoeblomajmbdbgkklcggiiolhigfkpak)
 
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge-Get%20BeeLadybug-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/beeladybug/foeplbjenflbmepfmhcplbnplclaekhf) *(open this link in Microsoft Edge to install)*
+
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.5-blue)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/blob/main/CHANGELOG.md)
 [![Version](https://img.shields.io/badge/version-1.0.5-2ea44f)](manifest.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
