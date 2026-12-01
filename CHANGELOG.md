@@ -21,7 +21,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Git history for this repository is a single commit, `first commit` (2026-11-22), and there are no version tags. That commit already contains extension version 1.0.5. It does not say what changed in each release, so the entries below are left blank instead of guessed.
 
+## [1.0.6] - 2026-12-01
 
+### Changed
+- The HUD no longer assigns HTML strings. The panel, issue rows, inspect rows, the event log, and the adapter buttons are built with `document.createElement`, `textContent`, and `replaceChildren`. Text from the page is shown as text.
+- The bundled engine version inside `content.js` is 0.6.17.
 
 ## [1.0.5] - 2026-11-21
 

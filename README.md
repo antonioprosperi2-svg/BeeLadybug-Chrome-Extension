@@ -2,14 +2,16 @@
 
 # BeeLadybug
 
-Inspect layout and CSS problems on the page you are looking at, then download an HTML report. BeeLadybug is a Manifest V3 Chrome extension. Version 1.0.5.
+Inspect layout and CSS problems on the page you are looking at, then download an HTML report. BeeLadybug is a Manifest V3 Chrome extension. Version 1.0.6.
+
+The HUD is built with DOM nodes and `textContent`. It does not assign HTML strings, so text from the page is shown as text.
 
 [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/beeladybug/hoeblomajmbdbgkklcggiiolhigfkpak)
 
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge-Get%20BeeLadybug-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/beeladybug/foeplbjenflbmepfmhcplbnplclaekhf) *(open this link in Microsoft Edge to install)*
 
-[![Changelog](https://img.shields.io/badge/changelog-v1.0.5-blue)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/blob/main/CHANGELOG.md)
-[![Version](https://img.shields.io/badge/version-1.0.5-2ea44f)](manifest.json)
+[![Changelog](https://img.shields.io/badge/changelog-v1.0.6-blue)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.6-2ea44f)](manifest.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/antonioprosperi2-svg/BeeLadybug-Chrome-Extension)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/releases)
 [![npm engine](https://img.shields.io/npm/v/bee-ladybug?label=engine%20on%20npm&color=red)](https://www.npmjs.com/package/bee-ladybug)
@@ -84,10 +86,10 @@ This is a plain JavaScript extension. There is no framework, no `package.json`, 
 
 | File | What it does |
 | --- | --- |
-| `manifest.json` | Manifest V3 entry. Name, version 1.0.5, `activeTab` and `scripting`, the popup, and the icons. |
+| `manifest.json` | Manifest V3 entry. Name, version 1.0.6, `activeTab` and `scripting`, the popup, and the icons. |
 | `popup.html` | The small popup. One button, **Attiva/Disattiva HUD**, and a status line. |
 | `popup.js` | Checks that the tab can be inspected, injects the two page scripts, then closes the popup. Clicking again removes the HUD. |
-| `content.js` | The script Chrome injects. It contains the HUD, the DOM, CSS, and canvas inspectors, the HTML report, and the on/off boot. The bundled engine version string inside this file is 0.6.14. |
+| `content.js` | The script Chrome injects. It contains the HUD, the DOM, CSS, and canvas inspectors, the HTML report, and the on/off boot. The bundled engine version string inside this file is 0.6.17. The HUD is built with `document.createElement`, `textContent`, and `replaceChildren`. |
 | `content.src.js` | The extension boot written as an ES module (`pagePlan`, entity messages, hiding the Ask button). It imports the engine from `../src/index.js`, which is not in this repository. The popup injects `content.js`, not this file. |
 | `entity-bridge.js` | Runs in the page. Copies `window.__BEE_ENTITIES__` into a `postMessage` every 100ms. |
 | `icons/` | `icon16.png`, `icon48.png`, and `icon128.png`. |
