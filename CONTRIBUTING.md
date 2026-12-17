@@ -46,10 +46,10 @@ Keep it vanilla JavaScript.
 - Match the style of the file you are editing. `popup.js` and `content.src.js` are modules. `entity-bridge.js` is a classic script.
 - Change only what the bug or feature needs.
 
-The engine (the HUD, the inspectors, and the report) lives in the main package:
+This extension is independent. Its version numbers are its own, and they are the numbers published on the Chrome Web Store and on Microsoft Edge Add-ons. Changes to the extension belong in this repository.
+
+The HUD, the inspectors, and the report were originally taken from BeeLadybug-universal, under the MIT license:
 
 https://github.com/antonioprosperi2-svg/BeeLadybug-universal
-
-A change to how a check works may belong there. A change to the toolbar button, the injection, or the entity bridge belongs here.
 
 By participating, you agree to the [code of conduct](CODE_OF_CONDUCT.md).

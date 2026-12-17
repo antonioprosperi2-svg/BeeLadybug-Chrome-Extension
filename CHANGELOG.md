@@ -10,7 +10,6 @@
 [![No frameworks](https://img.shields.io/badge/frameworks-none-brightgreen)](#)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/antonioprosperi2-svg/BeeLadybug-Chrome-Extension)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/releases)
-[![npm engine](https://img.shields.io/npm/v/bee-ladybug?label=engine%20on%20npm&color=red)](https://www.npmjs.com/package/bee-ladybug)
 [![View sample report](https://img.shields.io/badge/View%20sample%20report-HTML-ff3b5c?style=flat)](https://beeenginejs.com/wp-content/uploads/2026/11/report-20261122-1736.html)
 # Changelog
 
@@ -21,11 +20,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Git history for this repository is a single commit, `first commit` (2026-11-22), and there are no version tags. That commit already contains extension version 1.0.5. It does not say what changed in each release, so the entries below are left blank instead of guessed.
 
+The extension is independent. Its version numbers are its own, and the same number is used on the Chrome Web Store and on Microsoft Edge Add-ons. Code originally taken from BeeLadybug-universal stays under the MIT license.
+
+## [1.0.7] - 2026-12-17
+
+### Changed
+- The extension no longer follows the BeeLadybug-universal library version. The version string inside `content.js` is 1.0.7, the extension's own version.
+- The "engine on npm" badge is gone from the docs. Chrome Web Store and Microsoft Edge Add-ons both use this extension version.
+
 ## [1.0.6] - 2026-12-01
 
 ### Changed
 - The HUD no longer assigns HTML strings. The panel, issue rows, inspect rows, the event log, and the adapter buttons are built with `document.createElement`, `textContent`, and `replaceChildren`. Text from the page is shown as text.
-- The bundled engine version inside `content.js` is 0.6.17.
 
 ## [1.0.5] - 2026-11-21
 

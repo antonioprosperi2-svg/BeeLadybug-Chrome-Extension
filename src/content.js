@@ -2380,7 +2380,7 @@ document.querySelectorAll('table').forEach((table) => {
   }
 
   // src/core/BeeLadybugCore.js
-  var BEE_LADYBUG_VERSION = "0.6.17";
+  var BEE_LADYBUG_VERSION = "1.0.7";
   var CORE_DEFAULTS = Object.freeze({
     toggleKey: "F2",
     slowKey: "F3",

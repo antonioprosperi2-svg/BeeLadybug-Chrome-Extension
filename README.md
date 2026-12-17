@@ -2,7 +2,7 @@
 
 # BeeLadybug
 
-Inspect layout and CSS problems on the page you are looking at, then download an HTML report. BeeLadybug is a Manifest V3 Chrome extension. Version 1.0.6.
+Inspect layout and CSS problems on the page you are looking at, then download an HTML report. BeeLadybug is a Manifest V3 extension for Chrome and Microsoft Edge. Version 1.0.7 is its own version number, used on both the Chrome Web Store and Microsoft Edge Add-ons.
 
 The HUD is built with DOM nodes and `textContent`. It does not assign HTML strings, so text from the page is shown as text.
 
@@ -10,11 +10,10 @@ The HUD is built with DOM nodes and `textContent`. It does not assign HTML strin
 
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge-Get%20BeeLadybug-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/beeladybug/foeplbjenflbmepfmhcplbnplclaekhf) *(open this link in Microsoft Edge to install)*
 
-[![Changelog](https://img.shields.io/badge/changelog-v1.0.6-blue)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/blob/main/CHANGELOG.md)
-[![Version](https://img.shields.io/badge/version-1.0.6-2ea44f)](manifest.json)
+[![Changelog](https://img.shields.io/badge/changelog-v1.0.7-blue)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.0.7-2ea44f)](src/manifest.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/antonioprosperi2-svg/BeeLadybug-Chrome-Extension)](https://github.com/antonioprosperi2-svg/BeeLadybug-Chrome-Extension/releases)
-[![npm engine](https://img.shields.io/npm/v/bee-ladybug?label=engine%20on%20npm&color=red)](https://www.npmjs.com/package/bee-ladybug)
 [![Vanilla JS](https://img.shields.io/badge/vanilla-JavaScript-f7df1e?logo=javascript&logoColor=black)](#)
 [![No frameworks](https://img.shields.io/badge/frameworks-none-brightgreen)](#)
 [![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/hoeblomajmbdbgkklcggiiolhigfkpak?color=green)](https://chromewebstore.google.com/detail/beeladybug/hoeblomajmbdbgkklcggiiolhigfkpak)
@@ -86,11 +85,11 @@ This is a plain JavaScript extension. There is no framework, no `package.json`, 
 
 | File | What it does |
 | --- | --- |
-| `manifest.json` | Manifest V3 entry. Name, version 1.0.6, `activeTab` and `scripting`, the popup, and the icons. |
+| `manifest.json` | Manifest V3 entry. Name, version 1.0.7, `activeTab` and `scripting`, the popup, and the icons. |
 | `popup.html` | The small popup. One button, **Attiva/Disattiva HUD**, and a status line. |
 | `popup.js` | Checks that the tab can be inspected, injects the two page scripts, then closes the popup. Clicking again removes the HUD. |
-| `content.js` | The script Chrome injects. It contains the HUD, the DOM, CSS, and canvas inspectors, the HTML report, and the on/off boot. The bundled engine version string inside this file is 0.6.17. The HUD is built with `document.createElement`, `textContent`, and `replaceChildren`. |
-| `content.src.js` | The extension boot written as an ES module (`pagePlan`, entity messages, hiding the Ask button). It imports the engine from `../src/index.js`, which is not in this repository. The popup injects `content.js`, not this file. |
+| `content.js` | The script Chrome injects. It contains the HUD, the DOM, CSS, and canvas inspectors, the HTML report, and the on/off boot. The version string inside this file is the extension version, 1.0.7. The HUD is built with `document.createElement`, `textContent`, and `replaceChildren`. |
+| `content.src.js` | The extension boot written as an ES module (`pagePlan`, entity messages, hiding the Ask button). The popup injects `content.js`, not this file. |
 | `entity-bridge.js` | Runs in the page. Copies `window.__BEE_ENTITIES__` into a `postMessage` every 100ms. |
 | `icons/` | `icon16.png`, `icon48.png`, and `icon128.png`. |
 
@@ -98,11 +97,11 @@ This is a plain JavaScript extension. There is no framework, no `package.json`, 
 
 ![BeeLadybug HUD on a page](docs/demo.gif)
 
-## The engine behind it
+## Independent extension
 
-The inspectors, the HUD, and the report come from the BeeLadybug npm package. The extension wires that engine to a toolbar button. The package source, and how to use it outside Chrome, is in the main repository:
+This repository is the Chrome and Edge extension, with its own version numbers. Version 1.0.7 is the number published on the Chrome Web Store and on Microsoft Edge Add-ons. It does not follow the version of any npm package.
 
-https://github.com/antonioprosperi2-svg/BeeLadybug-universal
+The inspectors, the HUD, and the report were originally taken from [BeeLadybug-universal](https://github.com/antonioprosperi2-svg/BeeLadybug-universal). That code is MIT licensed, and the credit stays with that project. Changes to this extension are made here.
 
 ## Project docs
 
